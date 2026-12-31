@@ -1,0 +1,74 @@
+BEPT (Best Ever Paint Tools) — Features
+Drawing tools (24 tools)
+Pens and brushes: G-Pen, Pencil, Brush, Airbrush, Eraser, and Blend (6 sub-tools: smudge, blur, mix, stretch, and more).
+Direct draw: draws polylines and smooth curves point by point. You can undo just the last point with Backspace, Ctrl+Z, or right-click.
+Fill and color: Paint bucket (with tolerance and gap closing), linear and radial Gradient, and Picker.
+Shapes: line, arrow, rectangle, rounded rectangle, ellipse, polygon.
+Text: normal, circular, along a path, and vertical (manga).
+Retouch: dodge, burn, sharpen, and clone stamp (Alt+click to set the source).
+Liquify: push, bloat, and pinch.
+Pen, pressure, and brush engine
+Pressure sensitivity through Pointer Events. Tested with synthetic events only, not yet with a real Wacom, Huion, or XP-Pen tablet. It includes a pressure curve (default 1.5), minimum size, sensitivity gain, start taper, and mouse-speed simulation.
+A live pressure test pad in the panel.
+Pen tilt can influence the stroke.
+Brush engine: spacing, scatter, roundness, angle, size jitter, paper/canvas texture, and "follow direction".
+Presets: 5 built-in brushes plus your own saved presets.
+Custom brush tips: import a Photoshop .abr file or a PNG/JPG image, with an invert option.
+Stabilizer (stroke smoothing).
+Layers
+Regular layers, free layers (not tied to a panel), groups, masks (add, edit, invert, delete), clipping masks, alpha lock, and reference layers (visible but not exported).
+17 blend modes.
+Non-destructive adjustment layers: Brightness/Contrast, Hue/Saturation, Levels, Color balance, Posterize, Threshold, Gradient map, Sepia, Invert, Grayscale. Solid-color and gradient layers are also available.
+Multi-select layers: Ctrl/Cmd+click, Shift+click, a "Multi-select" mode, or long-press on touch screens. Selected layers can be merged, deleted all at once (undoable), or recorded.
+Selection and transform
+Rectangle and ellipse selection, Lasso (free-hand and polygon), and Auto select. All can be combined with add, subtract, and intersect.
+Free transform (Ctrl+T): move, scale, rotate, skew, and flip. Cut, Copy, Paste, and Crop to selection are also available.
+Comic features
+Panels: drag to create them. They snap to neighbors, and each panel has its own layer clipped to the panel shape.
+Cut panel: split a panel by drawing a line across it.
+Speech balloons: ellipse, rounded, rectangle, cloud, spiky, wavy, burst, and whisper, with a movable tail. Balloons and text stay editable with the Operation tool.
+Screentone and speed/focus lines.
+Print guides: bleed and safe margin in millimeters.
+Drawing aids
+Rulers: symmetry (vertical, horizontal, radial), grid with snapping, straight and parallel guides, and 1/2/3-point vanishing points for perspective.
+Light table: shows the previous or next tab as a faint overlay.
+Filters
+
+Gaussian blur, Sharpen, Brightness/Contrast, Hue/Saturation, Posterize, Threshold, Invert, Grayscale, White → transparent (extract line art), Levels, interactive per-channel Curves, Color balance, Motion blur, Pixelate, Noise, and Gradient map.
+
+View and interface
+Zoom, view rotation, mirror, Navigator, and a clickable History.
+Clip Studio-style gestures: Space to pan, Ctrl+Space to zoom in, Alt+Space to zoom out, Shift+Space to rotate the view.
+Side panels collapse one by one or all at once, and Tab hides them all.
+Tool shortcuts can be remapped.
+Interface in 6 languages: Indonesian, English, Japanese, Russian, Spanish, and French.
+Light and dark themes.
+Canvas, files, and printing
+New canvas presets: A4, A5, A6, B4 manga, B5, postcard, square, or a custom size in px, mm, cm, or inches. DPI is adjustable, and can be changed later with or without resampling pixels. Maximum size is 4000 px per side.
+Project format: .ianproject, which keeps layers, masks, panels, DPI, and the recording. Multi-page projects (several tabs) are supported.
+Import: PNG, JPEG, WebP, GIF, BMP, AVIF, SVG, and layered PSD and PSB (8-bit RGB, up to 4000 px).
+Export: PNG, JPEG, WebP, PSD, PSB, and PDF of all tabs. DPI is embedded in exported PNG, JPEG, and PSD files.
+Direct printing (Ctrl+P).
+Autosave to the browser with crash recovery, including when the app goes to the background.
+Not supported: .clip and .sai files.
+Timelapse recording
+Record the whole canvas, the selected layer, one fixed layer, or several selected layers. Recording frame size goes up to 3840 px.
+Video export: MP4 (H.264), AVI (MJPEG), or WebM, up to 4K (3840×2160).
+Aspect ratios: 16:9, 9:16, 4:3, 3:4, 3:2, 1:1, 21:9, or custom.
+A portrait canvas exported to landscape gets black borders.
+A BEPT watermark (icon plus text) that can be switched off.
+Also adjustable: FPS, hold on the last frame, and quality.
+AI assistant
+
+An AI anatomy check, available only when BEPT is opened through claude.ai.
+
+Platforms
+Web: the claude.ai artifact link, or a standalone HTML file.
+Windows: option 1 runs directly from HTML through Edge/Chrome; option 2 builds an installer or portable .exe (Electron).
+Android: portrait and landscape layouts, touch screen, smart pen support, palm rejection (Auto/Pen/Off modes), and focus mode. Available as an installable PWA and as an APK project. Android pen pressure and palm rejection have been tested with synthetic events only, not on a real phone or pen. The APK and .exe files have never been built in my environment.
+Other
+An About dialog with the BEPT promo poster, and a Donate menu (PayPal and Sociabuzz).
+A PDF manual in 5 languages (Indonesian, English, Japanese, Russian, French). It does not yet cover recent features such as layer multi-select and 4K video export.
+Not available yet
+
+Vector layers, a live preview for Curves before applying, and perspective with more than 3 vanishing points.
