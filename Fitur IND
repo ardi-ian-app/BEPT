@@ -1,0 +1,74 @@
+Fitur BEPT (Best Ever Paint Tools)
+Alat menggambar (24 alat)
+Pena dan kuas: G-Pen, Pensil, Kuas, Airbrush, Penghapus, Blend (6 sub-alat: usap, kabur, campur, tarik, dll.).
+Direct draw: garis patah dan kurva halus titik demi titik. Titik terakhir bisa dibatalkan dengan Backspace, Ctrl+Z, atau klik kanan.
+Isi dan warna: Ember cat (dengan toleransi dan penutupan celah), Gradasi linear dan radial, Pipet.
+Bentuk: garis, panah, persegi, persegi bulat, elips, poligon.
+Teks: biasa, melingkar, mengikuti jalur, dan vertikal (manga).
+Retouch: dodge, burn, pertajam, dan stempel klon (Alt+klik untuk sumber).
+Liquify: dorong, kembangkan, kerutkan.
+Pena, tekanan, dan mesin kuas
+Sensitif tekanan lewat Pointer Events dan sudah diuji dengan event tiruan; belum dicoba dengan tablet Wacom, Huion, atau XP-Pen sungguhan. Ada kurva tekanan (bawaan 1,5), ukuran minimum, penguatan sensitivitas, tapering awal goresan, dan simulasi kecepatan mouse.
+Ada pad uji tekanan langsung di panel.
+Kemiringan pena (tilt) bisa memengaruhi goresan.
+Mesin kuas punya: jarak, sebaran, kebulatan, sudut, variasi ukuran, tekstur kertas/kanvas, dan "ikuti arah".
+Preset: 5 kuas bawaan dan preset buatan sendiri.
+Ujung kuas kustom bisa diimpor dari file Photoshop .abr atau gambar PNG/JPG, dengan opsi balik warna.
+Stabilizer (penghalusan) goresan tersedia.
+Layer
+Layer biasa, layer bebas (tidak terikat panel), grup, mask (tambah, edit, balik, hapus), clipping mask, kunci alpha, dan layer referensi (terlihat tetapi tidak ikut ekspor).
+Ada 17 mode campur.
+Layer penyesuaian non-destruktif: Brightness/Contrast, Hue/Saturation, Levels, Color balance, Posterize, Threshold, Gradient map, Sepia, Invert, Grayscale. Ada juga layer warna solid dan gradasi.
+Multi-pilih layer: Ctrl/Cmd+klik, Shift+klik, mode "Pilih banyak", atau tekan lama di layar sentuh. Layer terpilih bisa digabung, dihapus sekaligus (bisa di-undo), atau direkam.
+Seleksi dan transformasi
+Seleksi persegi dan elips, Lasso (bebas dan poligon), dan Seleksi otomatis. Ketiganya bisa dikombinasikan: tambah, kurang, irisan.
+Transformasi bebas (Ctrl+T): pindah, skala, putar, miring, balik. Tersedia juga Potong, Salin, Tempel, dan Pangkas ke seleksi.
+Fitur komik
+Panel: buat dengan menyeret, menempel otomatis ke tetangga, dan setiap panel punya layer yang terpotong sesuai bentuk panel.
+Potong panel: belah panel dengan menarik garis.
+Balon kata: elips, bulat, kotak, awan, runcing, bergelombang, ledakan, dan bisik, dengan ekor yang bisa digeser. Balon dan teks bisa diedit lagi dengan alat Operasi.
+Screentone dan garis kecepatan/fokus.
+Panduan cetak: bleed dan margin aman dalam milimeter.
+Alat bantu gambar
+Penggaris: simetri (vertikal, horizontal, radial), grid dengan snap, pemandu lurus dan paralel, dan titik hilang 1/2/3 untuk perspektif.
+Table lampu (light table): menampilkan tab sebelumnya atau berikutnya sebagai bayangan.
+Filter
+
+Gaussian blur, Sharpen, Brightness/Contrast, Hue/Saturation, Posterize, Threshold, Invert, Grayscale, Putih → transparan (ekstrak garis), Levels, Curves interaktif per kanal, Color balance, Motion blur, Pixelate, Noise, dan Gradient map.
+
+Tampilan dan antarmuka
+Zoom, putar tampilan, cermin, Navigator, dan Riwayat yang bisa diklik.
+Gestur gaya Clip Studio: Space untuk menggeser, Ctrl+Space untuk zoom in, Alt+Space untuk zoom out, Shift+Space untuk memutar tampilan.
+Panel samping bisa dilipat satu per satu atau semua; tombol Tab menyembunyikan semuanya.
+Pintasan alat bisa diubah sendiri.
+Antarmuka 6 bahasa: Indonesia, Inggris, Jepang, Rusia, Spanyol, Prancis.
+Mode terang dan gelap.
+Kanvas, file, dan cetak
+Kanvas baru dengan preset A4, A5, A6, B4 manga, B5, kartu pos, persegi, atau ukuran bebas dalam px, mm, cm, inci. Ada pengaturan DPI, dan DPI bisa diubah belakangan (dengan atau tanpa resample piksel). Ukuran maksimal 4000 px per sisi.
+Format proyek: .ianproject (layer, mask, panel, DPI, dan rekaman ikut tersimpan), termasuk proyek multi-halaman (banyak tab).
+Impor: PNG, JPEG, WebP, GIF, BMP, AVIF, SVG, serta PSD dan PSB berlapis (RGB 8-bit, sampai 4000 px).
+Ekspor: PNG, JPEG, WebP, PSD, PSB, dan PDF untuk semua tab. DPI ikut tertanam di PNG, JPEG, dan PSD.
+Cetak langsung (Ctrl+P).
+Simpan otomatis ke browser dengan pemulihan setelah crash, termasuk saat aplikasi masuk ke latar belakang.
+Tidak didukung: file .clip dan .sai.
+Rekaman timelapse
+Merekam seluruh kanvas, layer terpilih, satu layer tetap, atau beberapa layer terpilih. Ukuran frame rekaman sampai 3840 px.
+Ekspor video: MP4 (H.264), AVI (MJPEG), atau WebM, sampai 4K (3840×2160).
+Rasio aspek bebas: 16:9, 9:16, 4:3, 3:4, 3:2, 1:1, 21:9, atau kustom.
+Kanvas portrait yang diekspor ke landscape mendapat tepi hitam.
+Watermark ikon dan teks "BEPT" yang bisa dimatikan.
+Pengaturan lain: FPS, tahan frame terakhir, dan kualitas.
+Asisten AI
+
+Pemeriksaan anatomi dengan AI, hanya tersedia saat BEPT dibuka lewat claude.ai.
+
+Platform
+Web: tautan artefak di claude.ai. Bisa juga sebagai file HTML mandiri.
+Windows: jalur 1 langsung dari HTML lewat Edge/Chrome tanpa jendela hitam; jalur 2 membangun installer atau .exe portabel (Electron).
+Android: layout portrait dan landscape, layar sentuh, pena pintar, palm rejection (mode Auto/Pen/Off), dan mode fokus. Tersedia sebagai PWA yang bisa dipasang dan proyek APK. Penolakan telapak tangan dan tekanan pena di Android baru diuji dengan event tiruan, belum di HP atau pena sungguhan. File APK dan .exe belum pernah dibangun di lingkungan saya.
+Lain-lain
+Dialog Tentang BEPT dengan poster promosi, dan menu Donasi (PayPal dan Sociabuzz).
+Panduan PDF dalam 5 bahasa (Indonesia, Inggris, Jepang, Rusia, Prancis), tetapi isinya belum mencakup fitur terbaru seperti multi-pilih layer dan ekspor video 4K.
+Belum ada
+
+Layer vektor, pratinjau langsung untuk Curves sebelum diterapkan, dan perspektif lebih dari 3 titik hilang.
